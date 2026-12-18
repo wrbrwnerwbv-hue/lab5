@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Salary Table</title>
+</head>
+<body>
+        <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        thead {
+            background-color: #333;
+            color: white;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tfoot {
+            background-color: #d3e8ff;
+            font-weight: bold;
+        }
+    </style>
+
+    <h2>Employee Salary Table</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Employee ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Basic Salary</th>
+                <th>Allowance</th>
+                <th>Total Salary</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Ram</td>
+                <td>HR</td>
+                <td>30000</td>
+                <td>5000</td>
+                <td>35000</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Shyam</td>
+                <td>IT</td>
+                <td>40000</td>
+                <td>6000</td>
+                <td>46000</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Sita</td>
+                <td>Finance</td>
+                <td>35000</td>
+                <td>5000</td>
+                <td>40000</td>
+            </tr>
+
+            <tr>
+                <td>104</td>
+                <td>Hari</td>
+                <td>Marketing</td>
+                <td>25000</td>
+                <td>4000</td>
+                <td>29000</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="3">Total</td>
+                <td>130000</td>
+                <td>20000</td>
+                <td>150000</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>
